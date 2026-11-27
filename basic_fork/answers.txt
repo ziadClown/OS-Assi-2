@@ -1,0 +1,25 @@
+1) Fork() -> call the System to create , Process and the New Process Called Child
+and Current Process Called Parent
+
+if it return 0; its Child 
+if it return >0; its Parent
+else its Failur Creation.
+
+2) the & -> run a new Process in Background
+sleep 300 & -> start process that sleep for 300s with Running terminal 
+
+the jobs -> list background processes 
+
+3) ps aux | grep sleep -> Display all important Processes in background that start 
+with process sleep 
+
+4) kill -STOP PID -> Pause process
+   kill -CONT PID -> resume process
+
+5) The Linker Combine Files and libraries to create exectable File
+   gcc links both files in one output file
+
+
+6) The Loader load executable file in memory and prepare it to execuation
+ 
+ 
